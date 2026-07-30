@@ -199,6 +199,10 @@ body.kitty-mode .paw-filled {
   padding: 0 1.25rem;
 }
 
+.research-page {
+  max-width: 1387px;
+}
+
 .hero {
   min-height: 400px;
   background-image:
@@ -412,22 +416,17 @@ h3 {
 
 /* Keep the project cards and research image at the same width. */
 .research-projects {
-  --research-width: 760px;
   min-width: 0;
   overflow: hidden;
 }
 
-.research-projects > .grid.two,
 .research-projects > .research-summary {
-  width: min(100%, var(--research-width));
-  max-width: var(--research-width);
-  margin-left: auto;
-  margin-right: auto;
+  width: 100%;
+  max-width: 100%;
   box-sizing: border-box;
-}
-
-.research-projects > .research-summary {
   margin-top: 1.5rem;
+  margin-right: auto;
+  margin-left: 0;
 }
 
 .research-projects > .research-summary img {
